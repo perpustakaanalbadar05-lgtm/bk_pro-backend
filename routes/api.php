@@ -16,4 +16,6 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::apiResource('academic-years', \App\Http\Controllers\AcademicYearController::class);
     Route::apiResource('school-classes', \App\Http\Controllers\SchoolClassController::class);
     Route::apiResource('students', \App\Http\Controllers\StudentController::class);
+    Route::apiResource('violations', \App\Http\Controllers\ViolationController::class);
+    Route::apiResource('counselings', \App\Http\Controllers\CounselingController::class);
 });

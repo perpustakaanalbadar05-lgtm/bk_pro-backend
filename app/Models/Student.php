@@ -20,4 +20,14 @@ class Student extends Model
     {
         return $this->belongsTo(SchoolClass::class, 'school_class_id');
     }
+
+    public function violations()
+    {
+        return $this->hasMany(Violation::class);
+    }
+
+    public function counselings()
+    {
+        return $this->hasMany(Counseling::class);
+    }
 }
